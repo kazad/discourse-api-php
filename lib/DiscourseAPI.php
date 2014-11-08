@@ -251,6 +251,10 @@ class DiscourseAPI
         return $this->_postRequest('/categories', $params, $userName);
     }
 
+    function getCategory($categoryName) {
+	return $this->_getRequest("/c/{$categoryName}.json");	
+    }
+
     /**
      * createTopic
      *
