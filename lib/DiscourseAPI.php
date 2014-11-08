@@ -45,6 +45,7 @@ class DiscourseAPI
 
         curl_setopt($ch, CURLOPT_URL, $url);
         curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
+	curl_setopt($ch, CURLOPT_FOLLOWLOCATION, true);
         $body = curl_exec($ch);
         $rc = curl_getinfo($ch, CURLINFO_HTTP_CODE);
         curl_close($ch);
@@ -272,6 +273,10 @@ class DiscourseAPI
             'reply_to_post_number' => $replyToId,
         );
         return $this->_postRequest('/posts', $params, $userName);
+    }
+
+    function getTopic($topicId) {
+	return $this->_getRequest('/t/' . $topicId . '.json');
     }
 
     /**
