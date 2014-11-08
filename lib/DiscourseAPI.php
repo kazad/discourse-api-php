@@ -280,7 +280,7 @@ class DiscourseAPI
     }
 
     function getTopic($topicId) {
-	return $this->_getRequest('/t/' . $topicId . '.json');
+	return $this->_getRequest("/t/{$topicId}.json");
     }
 
     /**
