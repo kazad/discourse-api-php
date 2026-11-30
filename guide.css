@@ -1,0 +1,198 @@
+
+
+body, html, .col {
+    height: 100%;
+    font-family: PT Serif;
+    color: #333;
+}
+
+#text-input {
+    width: 100%;
+    height: 700px;
+    margin: 10px auto;
+    background: #e5e5e5;
+    font-size: 12px;
+    font-family: monospace;
+}
+
+h1.title {
+    font-size: 24px;
+    text-align: center;
+}
+
+.col h2 {
+    text-align: center; 
+}
+
+.col {
+    width: 25%;
+    min-width: 425px;
+    float: left;
+    padding: 0px 20px;
+    border-right: 1px solid #ccc;
+}
+
+.col.markdown {
+    padding: 0px;   
+}
+
+.state input[type=text] {
+    width: 50%;   
+}
+
+.state input[type=submit] {
+    width: 45%;
+    margin-left: 5%;
+}
+
+.state {
+    min-height: 200px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    margin: 0px auto;
+    xwidth: 600px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* owl customizations */
+.owl-theme .owl-controls .owl-page span.owl-numbers {
+    font-family: Lato;   
+    font-size: 16px;
+}
+
+.owl-theme .owl-controls{
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+/* Updated styles for the render */
+
+h1, h2, h3, h4, h5 {
+    font-family: Lato, Arial;
+    font-style: italic;
+    font-weight: 700;
+}
+
+h1 {
+    color: #333;
+    font-weight: bold;
+}
+
+h3, h4, h5, h6 {
+    text-align: left;
+    font-size: 1.2em;
+}
+
+h2 {
+    font-size: 1.75em;
+    line-height: 1.225;
+    border-bottom: 1px solid #eee;
+}
+    
+.header {
+    xborder-bottom: 1px solid #ccc;
+}
+
+.subheader {
+    min-height: 250px;
+    color: #333;
+}
+
+.subheader h2 {
+     border-bottom: 1px solid #ccc;   
+}
+
+.item {
+    border: 1px solid #ccc;
+    border-bottom: 0px;
+    xborder-right: 0px;
+    border-left: 0px;
+    background: #fff;
+    padding: 15px;
+}
+    
+.item h2, .item h3, .item h4 {
+    font-size: 1.0em;
+    margin: 0px;
+    border: none;
+    background: #f5f5f5;
+    display: inline-block;
+    padding: 2px 10px 2px;
+    color: #333;
+    position: relative;
+    top: -16px;
+    left: -15px;
+    color: #6d1525;
+    border-top: 1px solid #ccc;
+}
+
+/* header stuff */
+#header {
+    color: #333;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 28px;
+    background: #f1ead6;
+    border-bottom: 5px solid #dfbc60;
+    padding: 20px 0px 10px 0px;
+    margin: 0px auto;
+    text-align: center;
+}
+
+#legend {
+    width: 100%;
+    color: #333;
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+
+
+/* Table of Contents Stuff */
+#toc {
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    position: fixed;
+    background: #333;
+    box-shadow: inset -5px 0 5px 0px #000;
+    width: 200px;
+    padding-top: 20px;
+    color: #fff;
+}
+
+#toc ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#toc li {
+    padding: 5px 10px;
+}
+
+#toc a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+}
+
+#toc .toc-h2 {
+    padding-left: 10px;
+}
+
+#toc .toc-h3 {
+    padding-left: 20px;
+}
+
+#toc .toc-active {
+    background: #336699;
+    box-shadow: inset -5px 0px 10px -5px #000;
+}
+
+
+
+
