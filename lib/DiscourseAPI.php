@@ -252,7 +252,11 @@ class DiscourseAPI
     }
 
     function getCategory($categoryName) {
-	return $this->_getRequest("/c/{$categoryName}.json");	
+    	return $this->_getRequest("/c/{$categoryName}.json");	
+    }
+
+    function getTag($tagName) {
+        return $this->_getRequest("/tags/{$tagName}.json");
     }
 
     /**
@@ -280,7 +284,7 @@ class DiscourseAPI
     }
 
     function getTopic($topicId) {
-	return $this->_getRequest("/t/{$topicId}.json");
+    	return $this->_getRequest("/t/{$topicId}.json");
     }
 
     /**
