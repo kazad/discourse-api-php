@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>    
+    <script src="jquery.min.js"></script>    
+    <script src="underscore.min.js"></script>
+    <script src="underscore.string.js"></script>
+    <script src="showdown.js"></script>
+    <script src="packery.pkgd.min.js"></script>
+    <script src="guide.js"></script>
+    <script src="toc.min.js" type="text/javascript"></script>
+    
+    <!-- Include js plugin -->
+    
+    <link href='http://fonts.googleapis.com/css?family=Lato:300,400,300italic,700italic|PT+Serif:400,700,400italic' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/foundation/5.5.2/css/foundation.min.css" type="text/css" />
+    <!--
+    <link rel="stylesheet" href="http://betterexplained.com/wp-content/themes/twentythirteen/style.css" type="text/css" />
+    -->
+    <link rel="stylesheet" href="guide.css"> 
+    
+    <style>
+    #wiki-preview {
+        xmax-width: 960px;
+        xborder: 1px solid #ccc;
+        xmargin: 0px auto;
+        xborder-right: 0px;
+    }
+        
+    body {
+        xbackground: #eaeaea;   
+    }
+    </style>
+    
+</head>
+
+<body>
+    
+    <div id="toc"></div>
+    
+    <div class="row">
+        <div class="large-12 columns">
+
+            <div id="header">
+                <div id="logo">
+                    <a href="http://betterexplained.com">
+                        <img src="http://betterexplained.com/wp-content/uploads/icons/bex.logo.new.png" height="50" width="246">
+                    </a>Intuition Wiki
+                </div>
+
+                <div id="legend">
+                    Collecting insights that made an idea click.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="markdown" style="width: 100%; display: none;">
+    <h2>Markdown</h2>
+<textarea id="text-input" oninput="scheduleUpdate()">
+# Calculus Study Guide
+
+This is an honest, realistic and self-motivating learning plan.
+
+* Bang for the buck: What's the best way to spend a few minutes? An hour?
+* Explore analogies, diagrams, and examples before getting into technical details.
+* Learning is a journey, not an all-or-nothing accomplishment.
+
+## Level 1: Quick Aha (1 Minute)
+        
+Calculus splits patterns apart and glues them together ("derive" and "integrate"). With clever rearrangements, we can find new insights.
+    
+For example, measuring the area of a circle is tough. Instead, split it into rings:
+    
+![](http://betterexplained.com/wp-content/uploads/calculus/disc_rings.png)
+
+Then "unroll" the rings into a triangle, and measure that instead:
+    
+![](http://betterexplained.com/wp-content/uploads/calculus/disc_rings_area.png)
+
+Whoa! We found the area in a much simpler way. Welcome to Calculus.
+    
+### Checkpoint
+
+* Do you want to learn more more?
+
+## Level 2: Intuitive Appreciation (15 minutes)
+
+### Read
+
+* [Lesson 1 - Use X-Ray and Time-Lapse Vision](http://betterexplained.com/calculus/lesson-1)
+* [Lesson 2 - Practice Your X-Ray and Time-Lapse Vision](http://betterexplained.com/calculus/lesson-2)
+* [Lesson 3 - Expanding Our Intuition](http://betterexplained.com/calculus/lesson-3)
+
+### Checkpoint
+    
+Describe, in your own words:
+
+ * What Calculus does
+ * X-Ray Vision
+ * Time-lapse Vision
+ * The tradeoffs when splitting a circle into rings, wedges, or boards
+ * How to build a 3d shape from 2d parts
+
+## Level 2.5: Technical Description (30 mins)
+
+### Read
+
+* [Lesson 4 - Learning The Official Terms](http://betterexplained.com/calculus/lesson-4)
+* [Lesson 5 - Music From The Machine](http://betterexplained.com/calculus/lesson-5)
+
+### Checkpoint
+    
+Describe, in your own words:
+
+* Integral
+* Derivative
+* Integrand (a single step)
+* Bounds of integration
+* Describe a Calculus action (splitting a circle into rings) using the official language
+* Enter the official language into Wolfram Alpha to solve the problem
+
+## Level 3: Basic Theory I (30 mins)
+
+### Read
+
+* [Lesson 6 - Improving Arithmetic And Algebra](http://betterexplained.com/calculus/lesson-6)
+* [Lesson 7 - Seeing How Lines Work](http://betterexplained.com/calculus/lesson-7)
+* [Lesson 8 - Playing With Squares](http://betterexplained.com/calculus/lesson-8)
+
+### Checkpoint
+    
+Describe, in your own words:
+
+* How integrals/derivatives relate to multiplication/division
+* Find the derivative/integral of a line
+* Find the derivative/integral of a constant
+* Find the derivative/integral of a square
+* Recognize the common notations for the derivative
+* Estimate the change in $f(x) = x^2$ using a step of size $dx$
+
+## Level 3.5: Basic Theory II (1 hour)
+
+### Read
+
+* [Lesson 9 - Working With Infinity](http://betterexplained.com/calculus/lesson-9)
+* [Lesson 10 - The Theory Of Derivatives](http://betterexplained.com/calculus/lesson-10)
+* [Lesson 11 - The Fundamental Theorem Of Calculus (FTOC)](http://betterexplained.com/calculus/lesson-11)
+* [Lesson 12 - The Basic Arithmetic Of Calculus](http://betterexplained.com/calculus/lesson-12)
+* [Lesson 13 - Finding Patterns In The Rules](http://betterexplained.com/calculus/lesson-13)
+* [Lesson 14 - The Fancy Arithmetic Of Calculus](http://betterexplained.com/calculus/lesson-14)
+
+### Checkpoint
+    
+Describe, in your own words:
+
+* How an infinite process can have a finite result
+* How a process with limited precision can point to a perfect result
+* The formal definition of the derivative
+* Estimate the change in $f(x) = x^2$ using a step of size $dx$, and let $dx$ go to zero. Verify the limit using Wolfram Alpha.
+* The Fundamental Theorem of Calculus (FTOC)
+
+### Checkpoint
+    
+Derive and put into your own words:
+
+* The addition rule: $(f + g)' = ?$
+* The product rule: $(f * g)' = ?$
+* The inverse rule: $(\frac{1}{x})' = ?$
+* The power rule: $ (x^n)' = ? $
+* The quotient rule: $(\frac{f}{g})' = ? $
+* Solve $ \frac{d}{dx} 3x^5 $ on your own and verify with Wolfram Alpha
+* Solve $ \int 2x^2 $ on your own and verify with Wolfram Alpha
+
+## Level 4: Basic Problem Solving (1 hour)
+
+### Read
+
+* [Lesson 15 - Discovering Archimedes’ Formulas](http://betterexplained.com/calculus/lesson-15)
+
+### Checkpoint
+    
+Describe how to turn the circumference of a circle into the area of a circle:
+
+* Explain your plan in plain English
+* Explain your plan using the official math notation
+* Apply the rules of Calculus to your equation and calculate the result
+* Verify the result using Wolfram Alpha
+* Repeat the steps above, turning the area of a circle into the volume of a sphere
+* Repeat the steps above, turning the volume of a sphere into the surface area of a sphere
+
+## Level 5: Gotta pass a course! (12 weeks)
+
+Gotcha. The best use of time is still spending a few hours on the above goals, to build a solid intuition. Then, begin your Calculus course, such as:
+
+* [*Elementary Calculus: An Infinitesimal Approach*](http://www.math.wisc.edu/~keisler/calc.html) by Jerome Keisler (2002). This book is based on infinitesimals (an alternative to limits, which I like) and has plenty of practice problems. Available in print or free online.
+
+* [*Calculus Made Easy*](http://www.gutenberg.org/files/33283/33283-pdf.pdf) by Silvanus Thompson (1914). This book follows the traditional limit approach, and is written in a down-to-earth style. Available on Project Gutenberg and print.
+ 
+* [MIT 1801: Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01sc-single-variable-calculus-fall-2010/). Includes video lectures, assignments, exams, and solutions. Available free online.
+
+As you go through the traditional course, keep this in mind:
+
+* **Review the intuitive definition.** Rephrase technical definitions in terms that make sense to you.
+
+* **It's completely fine to use online tools for help.** When stuck, get a hint, fix your mistakes, and try solving a new problem on your own.
+
+* **Relate graphs back to shapes.** Most courses emphasize graphs and slopes; convert the concepts to shapes to help visualize them.
+
+* **Skip limits if you get stuck**. Limits (and infinitesimals) were invented after the majority of Calculus. If you struggle, move on and return later.
+
+## Gotchas
+    
+## FAQ
+</textarea>
+        
+        <!--
+## Key insight
+    
+The imaginary number _i_ represents a rotation into the second dimension (the name "imaginary" was an insult, and it stuck). Negatives flip from +1 to -1 all at once, a 180-degree rotation. Imaginary numbers are "half a flip", or a 90-degree rotation. 
+
+#### In a word
+    
+Rotation
+
+#### 3-Second Quiz
+    
+Why is i^4 = 1?
+    
+## Analogy
+    
+Negative numbers were distrusted until the 1700s: How could you have less than nothing?
+
+We eventually realized numbers could exist on a number line, allowing us to move forward or backward from zero.
+
+Imaginary numbers express the idea that we can move upwards and downwards, or rotate around the number line.
+    
+## Diagram
+    
+![](http://betterexplained.com/wp-content/uploads/complex/imaginary_rotation.png)
+   
+## Example
+
+Explore powers of i: two turns is i^2, four turns is i^4.
+
+![](http://betterexplained.com/wp-content/uploads/complex/imaginary_cycle.png)
+    
+## Example
+
+Rotate the vector (3, 4) by 45 degrees without trig:
+
+![](http://betterexplained.com/wp-content/uploads/complex/imaginary_example2.png)
+    
+---
+    
+## Technical
+
+* We say _i_ (lowercase) is 1.0 in the imaginary dimension. Adding _i_ moves upward, multiplying by _i_ rotates you.
+* Imaginary exponents create a rotating circular path (Euler's Formula)
+* The choice of +i being counterclockwise is arbitrary. Swap i and -i and equations still hold. i^2 = -1 becomes (-i)^2 = -1. i^3 = -i becomes (-i)^3 = i. All are correct.
+ 
+## Resources
+
+[Intuitive Guide to Imaginary Numbers](/)
+[Understanding Complex Numbers](/)
+    
+## FAQ & Gotchas
+    
+* Don't think about x = sqrt(-1). Think x^2 = -1 or 1 * x * x = -1. "What operation, applied twice, turns 1 to -1?" (A 90-degree rotation.)
+
+* Don't think about x = sqrt(-1). Think x^2 = -1 or 1 * x * x = -1. "What operation, applied twice, turns 1 to -1?" (A 90-degree rotation.)    
+    
+* Don't think about x = sqrt(-1). Think x^2 = -1 or 1 * x * x = -1. "What operation, applied twice, turns 1 to -1?" (A 90-degree rotation.)
+-->
+        </div>
+            <div style="clear: both;"></div>
+
+        <div class="row">
+            <div id="sidebar" class="columns large-2 large-push-10">            <h2>Sidebar</h2>
+            </div>
+            <div id="wiki-preview" class="columns large-8 medium-12"></div>
+        </div>
+
+            <script>
+                var converter = new Showdown.converter();
+
+                var pendingUpdate = null;
+                function scheduleUpdate(){
+                    if (pendingUpdate) {
+                        clearTimeout(pendingUpdate);   
+                    }
+                    
+                    pendingUpdate = setTimeout(update, 250);
+                }
+                
+                function update() {
+                    console.log("updating");
+                    var html = converter.makeHtml($("#text-input").val());                    
+                    // $("#wiki-preview").html(html);
+                    
+                    $("#wiki-preview").html(wikiPreview(html));
+                    
+                    $('#toc').toc({
+                        selectors: 'h1,h2',
+                        container: '#wiki-preview'
+                    });
+                    
+                    /*
+                    setTimeout(function(){ 
+                        $('#wiki-preview').packery({
+                            itemSelector: '.item',
+                            gutter: 0
+                        });
+                    }, 100);
+                    */
+                }
+
+                $(function() {
+                    update();
+                               
+                    $('#toggle').click(function(e){
+                        e.preventDefault();
+                        $('.markdown').toggle();
+                        $('.preview').css('width', '100%').removeClass('col');
+                    });                    
+                });
+            </script>
+</body>
+</html>
